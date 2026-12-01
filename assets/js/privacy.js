@@ -12,8 +12,14 @@
     p.savedAt <= Date.now() && Date.now() - p.savedAt < lifetime;
   const read = () => {
     try {
-      const value = JSON.parse(localStorage.getItem(key));
-      if (valid(value)) return value;
+      const raw = localStorage.getItem(key);
+      if (raw !== null) {
+        try {
+          const value = JSON.parse(raw);
+          if (valid(value)) return value;
+        } catch (_) {}
+        localStorage.removeItem(key);
+      }
     } catch (_) {}
     return valid(temporary) ? temporary : null;
   };
