@@ -1,0 +1,18 @@
+/* OT Privacy First — local assets, no external requests */
+.ot-privacy-panel[hidden],.ot-privacy-panel [hidden]{display:none!important}
+.ot-privacy-panel{position:fixed;z-index:100;inset:auto auto max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));width:min(520px,calc(100% - 32px));max-height:min(72vh,600px);overflow:auto;overscroll-behavior:contain;background:#201e1e;color:#f8f5ee;border:1px solid #c9a66e;border-top:3px solid #c9a66e;padding:22px;box-shadow:0 10px 35px #0004;font:14px/1.65 "Segoe UI",Arial,sans-serif;box-sizing:border-box}
+.ot-privacy-panel h2{font:400 28px/1.2 "Bodoni Moda",Georgia,serif;margin:0 0 12px;color:#f8f5ee}
+.ot-privacy-panel p{color:#f8f5ee;margin:0 0 14px;font-size:14px}
+.ot-privacy-panel dl{margin:0 0 15px}
+.ot-privacy-panel dl div{border-top:1px solid #786348;padding:8px 0}
+.ot-privacy-panel dt{font-weight:600;color:#e1c28e}
+.ot-privacy-panel dd{margin:0;color:#f8f5ee}
+.ot-privacy-panel button{font:600 13px/1.4 "Segoe UI",Arial,sans-serif;min-height:44px;padding:10px 14px;background:#c9a66e;color:#201e1e;border:1px solid #c9a66e;cursor:pointer;white-space:normal}
+.ot-privacy-panel button[data-action="close"],.ot-privacy-panel button[data-action="reset"],.ot-privacy-panel button[data-action="details"]{background:transparent;color:#f8f5ee}
+.ot-privacy-panel button:focus-visible,.ot-privacy-panel a:focus-visible,.ot-privacy-panel h2:focus-visible{outline:3px solid #f8f5ee;outline-offset:3px}
+.ot-privacy-actions{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.ot-privacy-panel .ot-privacy-links{font-size:12px;margin:0}
+.ot-privacy-panel a{color:#e1c28e;text-decoration:underline}
+.ot-privacy-open .wa-float{visibility:hidden;pointer-events:none}
+@media(max-width:560px){.ot-privacy-panel{padding:16px;max-height:65vh;max-height:65dvh}.ot-privacy-panel h2{font-size:24px}.ot-privacy-actions>button{flex:1 1 125px}}
+@media(prefers-reduced-motion:reduce){.ot-privacy-panel{scroll-behavior:auto}}
