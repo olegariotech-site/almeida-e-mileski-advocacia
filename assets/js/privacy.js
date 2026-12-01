@@ -9,35 +9,54 @@
   const lifetime = 180 * 24 * 60 * 60 * 1000;
   const live = MEASUREMENT_ENABLED && location.origin === 'https://www.almeidaemileski.adv.br';
   let temporary = null;
+  // An affirmative choice requires both persistent storage and a session proof.
+  // If either storage area becomes inaccessible, measurement fails closed.
+  const sessionKey = key + '.session';
   const mode = live ? 'analytics' : 'preview';
   const valid = p => p && p.version === version && p.mode === mode &&
     typeof p.analytics === 'boolean' && (!p.analytics || live) &&
     p.marketing === false && Number.isFinite(p.savedAt) &&
     p.savedAt <= Date.now() && Date.now() - p.savedAt < lifetime;
   const read = () => {
+    if (valid(temporary) && !temporary.analytics) return temporary;
     try {
-      const raw = localStorage.getItem(key);
-      if (raw !== null) {
-        try { const value = JSON.parse(raw); if (valid(value)) return value; } catch (_) {}
-        localStorage.removeItem(key);
-      }
-    } catch (_) {}
-    return valid(temporary) && !temporary.analytics ? temporary : null;
+      const raw=localStorage.getItem(key);
+      if(raw===null)return null;
+      let value;
+      try { value=JSON.parse(raw); } catch (_) {}
+      if(!valid(value)){localStorage.removeItem(key);return null;}
+      if(!value.analytics)return value;
+      const proof=String(value.savedAt);
+      if(sessionStorage.getItem(sessionKey)!==proof)return null;
+      // Confirm both stores remain writable, without extending consent validity.
+      localStorage.setItem(key,raw);
+      sessionStorage.setItem(sessionKey,proof);
+      return value;
+    } catch (_) { return null; }
   };
   const save = analytics => {
-    const value = {version,mode,analytics,marketing:false,savedAt:Date.now()};
-    temporary = null;
+    const value={version,mode,analytics,marketing:false,savedAt:Date.now()};
+    temporary=null;
+    if(!analytics){
+      temporary=value;
+      try { sessionStorage.removeItem(sessionKey); } catch (_) {}
+      try { localStorage.setItem(key,JSON.stringify(value)); } catch (_) {
+        try { localStorage.removeItem(key); } catch (_) {}
+      }
+      return true;
+    }
+    if(!live)return false;
     try {
       localStorage.setItem(key,JSON.stringify(value));
-      const stored=JSON.parse(localStorage.getItem(key));
-      if(valid(stored)&&stored.analytics===analytics) return true;
+      sessionStorage.setItem(sessionKey,String(value.savedAt));
+      if(read()?.analytics===true)return true;
     } catch (_) {}
-    // Fail closed: an affirmative choice must survive reload and cross-tab revocation.
-    if(!analytics)temporary=value;
-    return !analytics;
+    save(false);
+    return false;
   };
   const clear = () => {
-    temporary = null;
+    temporary={version,mode,analytics:false,marketing:false,savedAt:Date.now()};
+    try { sessionStorage.removeItem(sessionKey); } catch (_) {}
     try { localStorage.removeItem(key); localStorage.removeItem('ot.almeida-mileski.privacy.v1'); } catch (_) {}
   };
   const measurement = createMeasurement(window,document,MEASUREMENT_ENABLED,()=>read()?.analytics===true);
@@ -47,7 +66,7 @@
   panel.setAttribute('aria-labelledby','ot-privacy-title');
   panel.innerHTML = '<h2 id="ot-privacy-title" tabindex="-1">Sua privacidade importa.</h2>' +
     (live ? '<p>Com sua autorização, usamos o Google Analytics para medir visitas a páginas institucionais gerais e cliques nos canais de contato. Você pode recusar ou revogar a qualquer momento. Não usamos publicidade personalizada.</p>' : '<p>Esta prévia não utiliza cookies de análise ou publicidade. Podemos guardar apenas a sua preferência de privacidade neste navegador.</p>') +
-    '<div id="ot-privacy-details" hidden><dl><div><dt>Necessários</dt><dd>Preferência local de privacidade, por até 180 dias.</dd></div><div><dt>Analíticos</dt><dd>' +
+    '<div id="ot-privacy-details" hidden><dl><div><dt>Necessários</dt><dd>Preferência local de privacidade, por até 180 dias. A futura autorização de análise também será limitada à sessão do navegador.</dd></div><div><dt>Analíticos</dt><dd>' +
     (live ? 'Opcionais. GA4, com cookies configurados para 3 meses a partir da primeira visita. Não medimos páginas de áreas jurídicas ou URLs com parâmetros não homologados.' : 'Preparados para revisão, ainda desativados.') +
     '</dd></div><div><dt>Publicidade</dt><dd>Desativada.</dd></div></dl><button type="button" data-action="reset">Apagar preferência salva</button></div>' +
     '<div class="ot-privacy-actions"><button type="button" data-action="necessary">Somente necessários</button>' +
@@ -84,7 +103,7 @@
         if (!save(true)) { measurement.stop(); status.textContent = 'Não foi possível registrar a escolha. A análise permanece desativada.'; break; }
         close(); measurement.sync(); status.textContent = 'Preferência de análise registrada. Publicidade desativada.'; break;
       case 'details': setDetails(details.hidden); break;
-      case 'reset': clear(); measurement.stop(); status.textContent = 'Preferência apagada. Recursos opcionais desativados.'; break;
+      case 'reset': clear(); measurement.stop(); status.textContent = 'Preferência revogada. Recursos opcionais desativados nesta sessão.'; break;
       case 'close': close(); break;
     }
   });
@@ -126,11 +145,12 @@
   function command(){layer.push(arguments);}
   const clearCookies=()=>{
     if(!available)return;
-    for(const item of d.cookie.split(';')){
+    let cookies; try { cookies=d.cookie.split(';'); } catch (_) { return; }
+    for(const item of cookies){
       const name=item.trim().split('=')[0];
       if(!/^_ga(?:_[A-Z0-9]+)?$/.test(name)&&name!=='_gid'&&name!=='_gat')continue;
       for(const domain of ['', '; Domain=almeidaemileski.adv.br','; Domain=www.almeidaemileski.adv.br']){
-        d.cookie=name+'=; Max-Age=0; Path=/; Secure; SameSite=Lax'+domain;
+        try { d.cookie=name+'=; Max-Age=0; Path=/; Secure; SameSite=Lax'+domain; } catch (_) {}
       }
     }
   };
