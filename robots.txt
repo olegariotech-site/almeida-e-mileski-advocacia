@@ -1,0 +1,7 @@
+# OT Legal — pre-lancamento: noindex,nofollow no HTML.
+# Permitir leitura da meta robots; robots.txt nao impede indexacao por si so.
+User-agent: *
+Allow: /
+
+# Ativar somente apos DNS, HTTPS e autorizacao de indexacao:
+# Sitemap: https://www.almeidaemileski.adv.br/sitemap.xml
