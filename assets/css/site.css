@@ -117,3 +117,12 @@ html{scroll-padding-top:112px}.section{padding-block:clamp(58px,6.5vw,94px)}
  .footer{padding-bottom:90px}.footer-legal{padding-top:20px}.wa-float{right:16px;bottom:max(16px,env(safe-area-inset-bottom))}
 }
 @media(prefers-reduced-motion:reduce){.signature::details-content{transition:none!important}.hero-photo{box-shadow:none}}
+
+/* V0.6 — institutional team and contact */
+.support-team{margin-top:52px;padding-top:36px;border-top:1px solid var(--line)}
+.support-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:start}
+.support-grid .portrait{max-width:440px}
+.support-grid .profile-copy{min-width:0}
+.support-note{margin-top:28px;max-width:780px;font-size:14px;color:var(--muted)}
+.footer a[href^="mailto:"],.contact-data a[href^="mailto:"]{overflow-wrap:anywhere;word-break:break-word;max-width:100%}
+@media(max-width:700px){.support-grid{grid-template-columns:1fr;gap:24px}.support-team{margin-top:40px;padding-top:28px}.support-grid .portrait{max-width:none}}
