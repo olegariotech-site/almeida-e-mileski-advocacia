@@ -158,3 +158,9 @@ html{scroll-padding-top:112px}.section{padding-block:clamp(58px,6.5vw,94px)}
 .hero-photo--framed::before,.hero-photo--framed::after{content:"";position:absolute;top:0;bottom:0;width:calc((100% - var(--portrait-gap))/2);box-sizing:border-box;border:1px solid var(--gold,#c9a66e);box-shadow:none;pointer-events:none;z-index:1}
 .hero-photo--framed::before{left:0;right:auto}
 .hero-photo--framed::after{left:auto;right:0}
+
+/* V0.8.3 — assinatura oficial OLEGARIO TECH, discreta e acessível. */
+.footer-legal .ot-credit{display:inline-flex;align-items:center;gap:6px;vertical-align:middle;white-space:nowrap;text-decoration:none;border-bottom:0;line-height:1.5}
+.footer-legal .ot-credit-logo{display:block;width:18px;height:18px;object-fit:contain;flex:none}
+.footer-legal .ot-credit-name{border-bottom:1px solid currentColor}
+.footer-legal .ot-credit:hover .ot-credit-name,.footer-legal .ot-credit:focus-visible .ot-credit-name{color:var(--gold,#c9a66e)}
