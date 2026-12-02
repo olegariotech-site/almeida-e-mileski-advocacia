@@ -142,3 +142,12 @@ html{scroll-padding-top:112px}.section{padding-block:clamp(58px,6.5vw,94px)}
 .support-note{margin-top:22px;max-width:960px;font-size:13px;line-height:1.7;color:var(--muted)}
 @media(max-width:700px){.support-team{margin-top:38px;padding-top:26px}.support-grid{grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:20px}.support-grid .portrait{max-width:150px}.support-grid .profile-copy h3,.support-grid .profile-copy h4{font-size:23px}}
 @media(max-width:480px){.support-grid{grid-template-columns:minmax(0,1fr);gap:18px}.support-grid .portrait{max-width:180px}.support-team>h2,.support-team>h3{margin-bottom:20px}}
+
+/* V0.8 — approved portraits, equal institutional panels, face-safe framing. */
+.hero-photo{aspect-ratio:1.44}
+.hero-photo img{object-fit:contain;object-position:center;background:var(--ink)}
+.partner .portrait{aspect-ratio:4/5}
+.partner .portrait img{object-position:center top}
+.portrait-note{font-size:10px!important;line-height:1.65!important;color:var(--muted);margin:10px 0 0!important}
+@media(max-width:900px){.hero figure{max-width:730px;justify-self:center}}
+@media(max-width:560px){.hero-photo{aspect-ratio:1.44}}
