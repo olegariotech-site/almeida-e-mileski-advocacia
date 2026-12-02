@@ -1,7 +1,6 @@
-# OT Legal — pre-lancamento: noindex,nofollow no HTML.
-# Permitir leitura da meta robots; robots.txt nao impede indexacao por si so.
+# OT Legal V0.9 — indexacao das paginas publicas do sitemap.
+# 404, politicas e termos mantem noindex,nofollow no HTML.
 User-agent: *
 Allow: /
 
-# Ativar somente apos DNS, HTTPS e autorizacao de indexacao:
-# Sitemap: https://www.almeidaemileski.adv.br/sitemap.xml
+Sitemap: https://www.almeidaemileski.adv.br/sitemap.xml
