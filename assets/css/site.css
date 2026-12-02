@@ -151,3 +151,10 @@ html{scroll-padding-top:112px}.section{padding-block:clamp(58px,6.5vw,94px)}
 .portrait-note{font-size:10px!important;line-height:1.65!important;color:var(--muted);margin:10px 0 0!important}
 @media(max-width:900px){.hero figure{max-width:730px;justify-self:center}}
 @media(max-width:560px){.hero-photo{aspect-ratio:1.44}}
+
+/* V0.8.1 — individual gold frames for the approved editorial portrait pair. */
+.hero-photo--framed{--portrait-gap:clamp(6px,2.5%,18px);border:0;box-shadow:none;background:transparent;isolation:isolate}
+.hero-photo--framed img{-webkit-mask-image:linear-gradient(to right,#000 0 calc(50% - var(--portrait-gap)/2),transparent calc(50% - var(--portrait-gap)/2) calc(50% + var(--portrait-gap)/2),#000 calc(50% + var(--portrait-gap)/2) 100%);mask-image:linear-gradient(to right,#000 0 calc(50% - var(--portrait-gap)/2),transparent calc(50% - var(--portrait-gap)/2) calc(50% + var(--portrait-gap)/2),#000 calc(50% + var(--portrait-gap)/2) 100%)}
+.hero-photo--framed::before,.hero-photo--framed::after{content:"";position:absolute;top:0;bottom:0;width:calc((100% - var(--portrait-gap))/2);box-sizing:border-box;border:1px solid var(--gold,#c9a66e);box-shadow:none;pointer-events:none;z-index:1}
+.hero-photo--framed::before{left:0;right:auto}
+.hero-photo--framed::after{left:auto;right:0}
