@@ -1,0 +1,41 @@
+{
+  "container": "GTM-5RB2QGTQ",
+  "measurementId": "G-RKGZ6JWTPB",
+  "status": "REVIEW ONLY — not imported or published",
+  "source_sha256": "3bd1ec229256866c1f4beb8de17cb9e223bf2aa15f9e0d4ead3ffb1bc3e9a870",
+  "changes": [
+    {
+      "tagId": "1",
+      "table": "configSettingsTable",
+      "set": {
+        "page_location": "{{DLV - ot_page_location}}",
+        "page_title": "{{DLV - ot_page_title}}",
+        "page_referrer": "{{DLV - ot_page_referrer}}",
+        "send_page_view": "false",
+        "cookie_expires": "7776000",
+        "cookie_update": "false",
+        "allow_google_signals": "false",
+        "allow_ad_personalization_signals": "false"
+      }
+    },
+    {
+      "tagId": "11",
+      "table": "eventSettingsTable",
+      "set": {
+        "page_location": "{{DLV - ot_page_location}}",
+        "page_title": "{{DLV - ot_page_title}}",
+        "page_referrer": "{{DLV - ot_page_referrer}}"
+      }
+    },
+    {
+      "tagId": "17",
+      "table": "eventSettingsTable",
+      "set": {
+        "page_location": "{{DLV - ot_page_location}}",
+        "page_title": "{{DLV - ot_page_title}}",
+        "page_referrer": "{{DLV - ot_page_referrer}}"
+      }
+    }
+  ],
+  "preserve": "analytics_storage required on all three tags; existing triggers, variables and ot_channel unchanged"
+}

@@ -154,6 +154,7 @@
       }
     }
   };
+  const pageContext=()=>({ot_page_location:host+w.location.pathname,ot_page_title:'Site institucional',ot_page_referrer:d.referrer||''});
   const start=()=>{
     if(started||stopped||!safe()||!hasConsent())return false;
     if(d.querySelector('script[src*="googletagmanager.com"],script[src*="google-analytics.com"]')||(w.dataLayer!==undefined&&(!Array.isArray(w.dataLayer)||w.dataLayer.length)))return false;
@@ -172,8 +173,8 @@
     tag.src='https://www.googletagmanager.com/gtm.js?id='+gtm;
     tag.onerror=()=>{w[disable]=true;stopped=true;};
     d.head.appendChild(tag);
-    layer.push({event:'ot_measurement_ready',ot_page_location:host+w.location.pathname,ot_page_title:'Site institucional',ot_page_referrer:d.referrer||''});
-    layer.push({event:'ot_page_view'});
+    layer.push({event:'ot_measurement_ready',...pageContext()});
+    layer.push({event:'ot_page_view',...pageContext()});
     return true;
   };
   const channel=href=>{
@@ -187,7 +188,7 @@
     if(!started||stopped||!hasConsent()||!safe())return false;
     const value=channel(href);
     if(!value)return false;
-    layer.push({event:'ot_contact_intent',ot_channel:value});
+    layer.push({event:'ot_contact_intent',ot_channel:value,...pageContext()});
     return true;
   };
   const stop=()=>{

@@ -1,0 +1,18 @@
+{
+  "base": "7402c435199ab99bfde59661e2e3343b295e5ea2",
+  "contract": {
+    "passed": 108,
+    "failed": 0,
+    "simulation": true
+  },
+  "browser": {
+    "passed": 10,
+    "failed": 0,
+    "page": "synthetic",
+    "gtm": "empty intercepted stub",
+    "real_google_requests": 0
+  },
+  "google_network_validation": "NOT EXECUTED",
+  "production_measurement_enabled": false,
+  "privacy_js_sha256": "a64969535ff5be71d15107767da058069892e3bc0e68f2389cf317bb68783208"
+}
