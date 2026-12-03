@@ -1,0 +1,24 @@
+{
+  "source_sha256": "03e3928f44275331369f8c0591899b6639a3a3b36485ee7b84199ea5b5ae74d2",
+  "checked_scope": "eight complementary adjustments + PR integration contracts, not structural re-audit",
+  "adjustments": {
+    "main_page_context": true,
+    "contact_page_context": true,
+    "google_signals_off": true,
+    "ad_personalization_off": true,
+    "cookie_duration_preserved": true,
+    "cookie_renewal_off": true,
+    "automatic_events_off": true,
+    "user_provided_data_off": true
+  },
+  "production_flag_false": true,
+  "real_google_transmission": false,
+  "previous_tests": "108 + 10 retained, NOT rerun",
+  "cookie_seconds": 7884000,
+  "runtime_pending": [
+    "Tag Assistant workspace connection without query/hash",
+    "GA4 network/DebugView",
+    "cookie effective expiration",
+    "ogt_dtc behavior: preventAnalytics=true, preventAllConsent=true; no change authorized"
+  ]
+}

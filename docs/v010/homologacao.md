@@ -1,4 +1,6 @@
-# V0.10 — Analytics & Privacy: homologação preparada
+# V0.10 — registro inicial (superado pela conferência final)
+
+**Atualização:** os ajustes pendentes descritos neste registro foram conferidos no export final. A proposta JSON foi desativada como proposta de importação. Cookies preservados: 7.884.000 segundos no ogt_cookie_settings, sem renovação. Configurações administrativas GA4 foram confirmadas pela direção, não reabertas nesta missão. Consulte `final-procedure.md` e `final-compatibility.json` para o parecer vigente. O texto abaixo registra o diagnóstico anterior, não novas pendências estruturais.
 
 Base main: `7402c435199ab99bfde59661e2e3343b295e5ea2`.
 GA4 `G-RKGZ6JWTPB`; GTM `GTM-5RB2QGTQ`.
@@ -11,7 +13,7 @@ O código mantém `MEASUREMENT_ENABLED = false`. O início depende de consentime
 
 Correção do código: repetir o contexto sanitizado em cada evento de página/contato, sem depender só dos valores anteriores da dataLayer. Não há título DOM, href, telefone, e-mail, texto do WhatsApp ou busca de localização nos payloads.
 
-**Pendência bloqueante no contêiner exportado:** a tag principal não define page_location, page_title ou page_referrer; o contato só define ot_channel. Isso não garante neutralização dos parâmetros automáticos do GA4 na inicialização/contato. A duração de três meses prometida no aviso também não está explícita no backup. A proposta `gtm-parameter-proposal.json` define os três parâmetros sanitizados nas três tags, cookie_expires=7776000, cookie_update=false e publicidade/sinais desabilitados na configuração. É proposta para revisão, NÃO é um JSON de importação; nenhuma configuração Google foi alterada.
+**Pendência bloqueante no contêiner exportado:** a tag principal não define page_location, page_title ou page_referrer; o contato só define ot_channel. Isso não garante neutralização dos parâmetros automáticos do GA4 na inicialização/contato. A duração de três meses prometida no aviso também não está explícita no backup. A proposta `gtm-parameter-proposal.json` define os três parâmetros sanitizados nas três tags, cookie_expires=7884000, cookie_update=false e publicidade/sinais desabilitados na configuração. É proposta para revisão, NÃO é um JSON de importação; nenhuma configuração Google foi alterada.
 
 Não afirmar que os parâmetros automáticos estão neutralizados em rede até validar o comportamento real das tags e da propriedade. Enhanced Measurement e demais configurações remotas do fluxo não são demonstradas pelo export GTM; precisam ser conferidas, especialmente page_view por histórico, cliques de saída, pesquisa, formulários, user-provided data, sinais Google e publicidade. Não há garantia de anonimato: mesmo uma ativação consentida pode transmitir identificadores de cookies e metadados de rede ao Google.
 
