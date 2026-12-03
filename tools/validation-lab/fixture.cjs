@@ -1,0 +1,6 @@
+'use strict';
+const P=require('./policy.cjs');
+const contacts={whatsapp:'https://wa.me/5519994531042?text=OT_TEST_ONLY',telefone:'tel:+5519994531042',email:'mailto:almeidaemileski.adv@gmail.com',localizacao:'https://www.google.com/maps/search/?api=1&query=OT_TEST_ONLY'};
+function instrument(source){const marker='  const panel = document.createElement(\'section\');';if(!source.includes(marker))throw Error('Unknown fixture instrumentation point');return source.replace('const MEASUREMENT_ENABLED = false;','const MEASUREMENT_ENABLED = true;').replace(marker,"  window.__otLabContact = href => measurement.click(href);\n"+marker)}
+const html=`<!doctype html><meta charset="utf-8"><title>OT synthetic PRIVATE TITLE</title><script src="/assets/js/privacy.js" defer></script><body><h1>OT Validation Lab — sintético</h1><a data-privacy-settings href="#">Privacidade</a><p><a href="${P.HOST}/">Home</a> <a href="${P.HOST}/contato/">Contato</a></p><p>${Object.keys(contacts).map(c=>`<button type="button" data-ot-channel="${c}">${c}</button>`).join(' ')}</p><script>addEventListener('DOMContentLoaded',()=>{const contacts=${JSON.stringify(contacts)};document.addEventListener('click',e=>{const b=e.target.closest('button[data-ot-channel]');if(b&&e.isTrusted)window.__otLabContact(contacts[b.dataset.otChannel]);});});</script>`;
+module.exports={html,instrument};
