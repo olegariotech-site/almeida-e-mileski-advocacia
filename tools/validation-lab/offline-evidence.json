@@ -1,0 +1,32 @@
+{
+  "mode": "offline",
+  "source_sha256": "a64969535ff5be71d15107767da058069892e3bc0e68f2389cf317bb68783208",
+  "started": "2026-12-03T16:19:50.195Z",
+  "network": [
+    {
+      "time": "2026-12-03T16:19:51.087Z",
+      "action": "blocked",
+      "reason": "gate-or-consent"
+    }
+  ],
+  "cookies": [],
+  "debugView": "NOT_VERIFIED",
+  "preview": "NOT_VERIFIED",
+  "cleanup": true,
+  "windows10": "NOT_VALIDATED",
+  "smoke": {
+    "gate": "BLOCKED",
+    "networkReleased": 0
+  },
+  "eventCounts": {
+    "page_view": 0,
+    "ot_contact_intent": 0
+  },
+  "homologation": "NOT_AUTOMATICALLY_APPROVED",
+  "finished": "2026-12-03T16:19:51.240Z",
+  "new_policy_checks": {
+    "passed": 18,
+    "failed": 0
+  },
+  "previous_118_tests": "NOT_RERUN"
+}
