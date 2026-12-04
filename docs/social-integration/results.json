@@ -1,0 +1,372 @@
+{
+  "base": "7402c435199ab99bfde59661e2e3343b295e5ea2",
+  "pages": 13,
+  "static": [
+    "Protected JS, consent CSS, domain, robots, sitemap, 404 and photographs unchanged",
+    "13 pages preserve SEO, legal copy, navigation and non-contact content",
+    "Exactly one LegalService definition, retaining canonical office ID",
+    "Only static local SVG icons added; measurement disabled",
+    "Home desktop first viewport pixel-identical to base"
+  ],
+  "browser": [
+    {
+      "page": "areas/direito-bancario/index.html",
+      "width": 320,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "areas/direito-de-familia-e-sucessoes/index.html",
+      "width": 320,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "areas/direito-do-consumidor/index.html",
+      "width": 320,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "areas/direito-imobiliario-e-condominial/index.html",
+      "width": 320,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "areas/direito-previdenciario-e-assistencial/index.html",
+      "width": 320,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "as-advogadas/index.html",
+      "width": 320,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "contato/index.html",
+      "width": 320,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "conteudos/index.html",
+      "width": 320,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "index.html",
+      "width": 320,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "o-escritorio/index.html",
+      "width": 320,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "politica-de-cookies/index.html",
+      "width": 320,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "politica-de-privacidade/index.html",
+      "width": 320,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "termos-de-uso/index.html",
+      "width": 320,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "areas/direito-bancario/index.html",
+      "width": 390,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "areas/direito-de-familia-e-sucessoes/index.html",
+      "width": 390,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "areas/direito-do-consumidor/index.html",
+      "width": 390,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "areas/direito-imobiliario-e-condominial/index.html",
+      "width": 390,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "areas/direito-previdenciario-e-assistencial/index.html",
+      "width": 390,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "as-advogadas/index.html",
+      "width": 390,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "contato/index.html",
+      "width": 390,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "conteudos/index.html",
+      "width": 390,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "index.html",
+      "width": 390,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "o-escritorio/index.html",
+      "width": 390,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "politica-de-cookies/index.html",
+      "width": 390,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "politica-de-privacidade/index.html",
+      "width": 390,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "termos-de-uso/index.html",
+      "width": 390,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "areas/direito-bancario/index.html",
+      "width": 1440,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "areas/direito-de-familia-e-sucessoes/index.html",
+      "width": 1440,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "areas/direito-do-consumidor/index.html",
+      "width": 1440,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "areas/direito-imobiliario-e-condominial/index.html",
+      "width": 1440,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "areas/direito-previdenciario-e-assistencial/index.html",
+      "width": 1440,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "as-advogadas/index.html",
+      "width": 1440,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "contato/index.html",
+      "width": 1440,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "conteudos/index.html",
+      "width": 1440,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "index.html",
+      "width": 1440,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "o-escritorio/index.html",
+      "width": 1440,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "politica-de-cookies/index.html",
+      "width": 1440,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "politica-de-privacidade/index.html",
+      "width": 1440,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    },
+    {
+      "page": "termos-de-uso/index.html",
+      "width": 1440,
+      "overflow": false,
+      "links": 2,
+      "icons": true,
+      "hours": true,
+      "navigation": true
+    }
+  ],
+  "externalRequests": [],
+  "errors": [],
+  "screenshots": [
+    "contact-390.png",
+    "home-footer-390.png",
+    "contact-1440.png",
+    "home-footer-1440.png"
+  ]
+}
