@@ -78,6 +78,12 @@ html{scroll-padding-top:112px}.section{padding-block:clamp(58px,6.5vw,94px)}
 .footer-grid nav{display:flex;flex-direction:column;align-items:flex-start;gap:0;max-width:none}
 .footer-grid nav a,.footer-contact{font-size:12px;line-height:1.65;min-height:36px;display:inline-flex;align-items:center;text-decoration:none}
 .footer a:hover{color:var(--gold)}.footer-grid p{font-size:12px;line-height:1.85}
+.social-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px}
+.social-links .social-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 0;font:400 13px/1.5 var(--sans);text-decoration:none}
+.social-link img{display:block;width:20px;height:20px;flex:none}
+.social-link:hover{text-decoration:underline;text-underline-offset:4px}
+.social-link:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:2px}
+.contact-data .social-links{margin-top:0}
 .footer-registers{display:flex;gap:12px 40px;flex-wrap:wrap;padding:18px 0;border-top:1px solid #514533}
 .footer-registers p{margin:0;font-size:11px}.footer-legal{display:flex;align-items:flex-start;justify-content:space-between;gap:35px}
 .footer-legal p{margin:0;line-height:1.8}.footer-legal p:last-child{flex:none;text-align:right}
